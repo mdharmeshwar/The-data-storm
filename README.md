@@ -1,4 +1,4 @@
-# The Data Hub
+# The Data Storm
 
 A REST API built with Node.js, Express, and MongoDB Atlas. Supports full CRUD for blog posts with author relationships.
 

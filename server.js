@@ -16,7 +16,7 @@ connectDB()
     app.use(logger);
 
     app.get('/', (req, res) => {
-      res.status(200).json({ message: 'Welcome to The Data Hub API' });
+      res.status(200).json({ message: 'Welcome to The Data Storm API' });
     });
 
     app.use('/posts', postRoutes);

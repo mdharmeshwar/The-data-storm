@@ -4,7 +4,7 @@
 
 ### Objective
 
-Migrate the Data Hub API from in-memory arrays to persistent cloud storage using MongoDB Atlas and Mongoose.
+Migrate the Data Storm API from in-memory arrays to persistent cloud storage using MongoDB Atlas and Mongoose.
 
 ### What Changed from Sprint 09
 

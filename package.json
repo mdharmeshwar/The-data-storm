@@ -1,7 +1,7 @@
 {
-  "name": "data-hub",
+  "name": "data-storm",
   "version": "1.0.0",
-  "description": "REST API for The Data Hub — Sprint 10",
+  "description": "REST API for The Data Storm — Sprint 10",
   "main": "server.js",
   "engines": {
     "node": ">=18.0.0"
